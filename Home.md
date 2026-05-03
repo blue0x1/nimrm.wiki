@@ -12,6 +12,7 @@ nimrm provides a compact, fast, and dependency-free WinRM shell for interactive 
 - [[File Transfers]] - Upload, download, and recursive directory transfers
 - [[In-Memory Operations]] - PowerShell script import and .NET assembly execution
 - [[Reconnaissance]] - AD context and OPSEC auditing commands
+- [[Session Management]] - Multiple concurrent sessions and pivoting
 - [[Architecture]] - Internal design and module structure
 - [[Build System]] - Makefile targets and cross-compilation
 - [[Troubleshooting]] - Common issues and debugging
