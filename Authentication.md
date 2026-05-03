@@ -40,22 +40,6 @@ Options:
 - `-Z` / `--krb-zone` overrides the Kerberos realm
 - `-K` / `--kerb-spn` overrides the SPN (default: `HTTP/hostname`)
 
-## Message Encryption
-
-By default, nimrm uses NTLM message encryption automatically when connecting over HTTP. This wraps every SOAP message inside an encrypted NTLM envelope.
-
-```bash
-# Force encryption on
-nimrm -T 192.168.1.10 -A 'CORP\user' -P 'Password123' --seal
-
-# Explicit control
-nimrm -T 192.168.1.10 -A 'CORP\user' -P 'Password123' --message-encryption always
-nimrm -T 192.168.1.10 -A 'CORP\user' -P 'Password123' --message-encryption never
-nimrm -T 192.168.1.10 -A 'CORP\user' -P 'Password123' --message-encryption auto
-```
-
-For Kerberos, message wrapping uses GSSAPI IOV buffers for encryption and integrity verification.
-
 ## TLS / HTTPS
 
 Connect over HTTPS instead of HTTP:
